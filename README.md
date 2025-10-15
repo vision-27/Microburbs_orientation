@@ -31,6 +31,9 @@ Run `main()` in the provided script to execute the full analysis pipeline:
 - Matches transaction properties
 - Saves outputs: `parcel_orientations.csv`, `properties_with_orientation.csv`, `orientation_map.png`, `orientation_statistics.png`
 
+<img width="3093" height="2779" alt="image" src="https://github.com/user-attachments/assets/fe3982f1-12ff-42e5-9c3c-394a89d0162c" />
+
+
 ## Assumptions and Limitations
 
 - Longest parcel edge represents street frontage; houses face perpendicular to frontage
@@ -54,3 +57,5 @@ Run `main()` in the provided script to execute the full analysis pipeline:
 ***
 
 This project equips Australian residential property investors with geospatial insights into home orientations that materially impact property value and living quality.
+
+
