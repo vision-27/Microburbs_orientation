@@ -51,11 +51,6 @@ Run `main()` in the provided script to execute the full analysis pipeline:
 - Implement confidence scoring for parcel regularity and road adjacency
 - Develop an interactive dashboard for investors to explore orientation by suburb
 
-## Contact
-
-For questions or collaboration, please contact:  
-[Your Name] – [Your Email] – [Your LinkedIn or GitHub]
-
 ***
 
 This project equips Australian residential property investors with geospatial insights into home orientations that materially impact property value and living quality.
